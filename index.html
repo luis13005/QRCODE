@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <script>
+    const ua = navigator.userAgent.toLowerCase();
+
+    if (ua.includes("android")) {
+      window.location.href = "https://play.google.com/store/apps/details?id=devup.tecnologia.offestetica";
+    } else if (ua.includes("iphone") || ua.includes("ipad")) {
+      window.location.href = "https://apps.apple.com/app/id1488876865";
+    } else {
+      window.location.href = "https://play.google.com/store/apps/details?id=devup.tecnologia.offestetica";
+    }
+  </script>
+</head>
+<body>
+  Redirecionando...
+</body>
+</html>
